@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Henrique%20Oliveira&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Automa%C3%A7%C3%A3o%20%C2%B7%20Infraestrutura&descSize=20&descAlignY=60" alt="Henrique Oliveira - Full Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:0f2027,70:203a43,100:2c5364&height=260&section=header&text=Kennedy&fontSize=96&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Full%20Stack%20Developer%20%E2%80%A2%20Automa%C3%A7%C3%A3o%20%E2%80%A2%20Infraestrutura&descSize=20&descAlignY=58&descColor=58A6FF" width="100%" alt="Kennedy - Full Stack Developer" />
 
 <a href="https://github.com/kennedy-hkdv">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Aplica%C3%A7%C3%B5es+web+do+front-end+ao+banco+de+dados;Automa%C3%A7%C3%A3o+e+integra%C3%A7%C3%A3o+entre+sistemas;Suporte+de+TI+e+infraestrutura;Sistemas+e+interfaces+para+jogos+(FiveM);Compartilhando+conhecimento+em+ebooks+gratuitos" alt="Frases animadas" />
@@ -8,9 +8,16 @@
 
 <br/>
 
-📍 Guarapuava, PR — Brasil
+<img src="https://img.shields.io/badge/Full%20Stack-0f2027?style=for-the-badge&logo=react&logoColor=58A6FF" alt="Full Stack" />
+<img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o-0f2027?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="Automação" />
+<img src="https://img.shields.io/badge/TI%20%26%20Infra-0f2027?style=for-the-badge&logo=linux&logoColor=FCC624" alt="TI e Infra" />
+<img src="https://img.shields.io/badge/Game%20Dev-0f2027?style=for-the-badge&logo=lua&logoColor=white" alt="Game Dev" />
 
+<br/><br/>
+
+<img src="https://img.shields.io/badge/%F0%9F%93%8D%20Guarapuava%2C%20PR%20%E2%80%94%20Brasil-161b22?style=flat-square" alt="Guarapuava, PR — Brasil" />
 <img src="https://komarev.com/ghpvc/?username=kennedy-hkdv&label=Visitas&color=2c5364&style=flat-square" alt="Visitas" />
+<img src="https://img.shields.io/github/followers/kennedy-hkdv?label=Seguidores&style=flat-square&color=2c5364&logo=github" alt="Seguidores" />
 
 </div>
 
@@ -75,7 +82,6 @@ Cursos e trilhas de desenvolvimento nas plataformas:
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=kennedy-hkdv&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&locale=pt-br" alt="Estatísticas do GitHub" />
-
 </div>
 
 ## 🤝 Vamos conversar
