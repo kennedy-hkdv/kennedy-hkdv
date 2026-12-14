@@ -25,7 +25,7 @@
 
 ### 📈 Minhas contribuições
 
-<a href="https://github.com/kennedy-hkdv"><img src="https://ghchart.rshah.org/58A6FF/kennedy-hkdv" width="100%" alt="Calendário de contribuições do último ano" /></a>
+<a href="https://github.com/kennedy-hkdv"><img src="assets/contribuicoes.svg" width="100%" alt="Contribuições reais no último ano" /></a>
 
 </div>
 
