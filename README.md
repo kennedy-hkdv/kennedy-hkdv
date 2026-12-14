@@ -29,6 +29,10 @@
 
 **🚨 Deu erro no FiveM?** Veja os [guias de erros comuns e como corrigir](https://github.com/kennedy-hkdv/fivem-recursos-uteis/tree/main/erros)
 
+🇺🇸 [FiveM error fixes in English](https://github.com/kennedy-hkdv/fivem-recursos-uteis/tree/main/erros/en)
+
+💬 [Meu perfil no fórum Cfx.re](https://forum.cfx.re/u/kndumal) • [Meus posts no TabNews](https://www.tabnews.com.br/henriquercn)
+
 </div>
 
 ---
