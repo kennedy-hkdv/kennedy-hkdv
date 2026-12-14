@@ -31,9 +31,13 @@
 
 <div align="center">
 
-### 📚 Ebooks gratuitos de Lua e FiveM em português
+### 📚 Ebooks gratuitos de Lua e FiveM
 
 [**📘 Lua do Zero**](https://github.com/kennedy-hkdv/ebook-lua-do-zero) • [**🎮 FiveM: Primeiros Passos**](https://github.com/kennedy-hkdv/ebook-fivem-primeiros-passos) • [**🖥️ FiveM: NUI e MySQL**](https://github.com/kennedy-hkdv/ebook-fivem-nui-e-mysql) • [**🔗 Recursos úteis**](https://github.com/kennedy-hkdv/fivem-recursos-uteis)
+
+### 💼 Ebooks gratuitos de negócios
+
+[**📦 Dropshipping para iniciantes**](https://github.com/kennedy-hkdv/ebook-dropshipping-iniciantes) • [**🎯 Leads e vendas**](https://github.com/kennedy-hkdv/ebook-leads-e-vendas)
 
 **🚨 Deu erro no FiveM?** Veja os [guias de erros comuns e como corrigir](https://github.com/kennedy-hkdv/fivem-recursos-uteis/tree/main/erros)
 
