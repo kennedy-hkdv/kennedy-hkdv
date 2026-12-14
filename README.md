@@ -29,7 +29,7 @@
 
 ### 💼 Ebooks gratuitos de negócios
 
-[**📦 Dropshipping para iniciantes**](https://github.com/kennedy-hkdv/ebook-dropshipping-iniciantes) • [**🎯 Leads e vendas**](https://github.com/kennedy-hkdv/ebook-leads-e-vendas)
+[**📦 Dropshipping para iniciantes**](https://github.com/kennedy-hkdv/ebook-dropshipping-iniciantes) • [**🎯 Leads e vendas**](https://github.com/kennedy-hkdv/ebook-leads-e-vendas) • [**📣 Tráfego pago**](https://github.com/kennedy-hkdv/ebook-trafego-pago-iniciantes) • [**💬 Vendas no WhatsApp**](https://github.com/kennedy-hkdv/ebook-whatsapp-atendimento-e-vendas) • [**⚙️ Automação com n8n**](https://github.com/kennedy-hkdv/ebook-automacao-n8n)
 
 **🚨 Deu erro no FiveM?** Veja os [guias de erros comuns e como corrigir](https://github.com/kennedy-hkdv/fivem-recursos-uteis/tree/main/erros)
 
